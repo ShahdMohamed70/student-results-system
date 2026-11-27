@@ -1,0 +1,38 @@
+body {
+    background-color: #f4f6f9;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+#errorBox:not(:empty) {
+    background-color: #f8d7da;
+    border: 1px solid #f5c2c7;
+    color: #842029 !important;
+    padding: 12px 15px;
+    border-radius: 8px;
+}
+
+.student-item {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-right: 4px solid #0d6efd;
+    border-radius: 8px;
+    padding: 12px 16px;
+    margin-bottom: 10px;
+    transition: transform 0.15s ease;
+}
+
+.student-item:hover {
+    transform: translateX(-3px);
+}
+
+.report-box {
+    background-color: #edf7ed;
+    border: 1px solid #c3e6cb;
+    border-radius: 8px;
+    padding: 16px;
+}
